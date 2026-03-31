@@ -1,0 +1,20 @@
+.modern-pagination .page-link {
+    border: none;
+    margin: 0 5px;
+    border-radius: 50% !important;
+    /* Circular buttons */
+    color: #555;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.modern-pagination .page-item.active .page-link {
+    background-color: #6c5ce7;
+    /* Soft Purple */
+    color: white;
+}
+
+.modern-pagination .page-link:hover {
+    background-color: #f1f1f1;
+    transform: translateY(-2px);
+}
